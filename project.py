@@ -81,7 +81,7 @@ class Grid:
                 else:
                     self.mesh[i][j] = HEALTHY  # everyone else is healthy
 
-        # seed patient zero cluster right in the middle
+        # placing three infected units in the middle
         mid_r = self.rows // 2
         mid_c = self.cols // 2
         self.mesh[mid_r][mid_c] = INFECTED
